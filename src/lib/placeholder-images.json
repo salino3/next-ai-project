@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-japanese-feast",
+      "description": "A beautiful spread of diverse Japanese dishes",
+      "imageUrl": "https://picsum.photos/seed/japanese-feast-77/1200/600",
+      "imageHint": "japanese food"
+    },
+    {
+      "id": "sushi-platter-deluxe",
+      "description": "Premium assortment of nigiri and rolls",
+      "imageUrl": "https://picsum.photos/seed/sushi-platter-123/400/300",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "spicy-tuna-roll",
+      "description": "Fresh tuna with spicy mayo and cucumber",
+      "imageUrl": "https://picsum.photos/seed/tuna-roll-45/400/300",
+      "imageHint": "spicy tuna sushi"
+    },
+    {
+      "id": "tonkotsu-ramen",
+      "description": "Creamy pork bone broth with chashu",
+      "imageUrl": "https://picsum.photos/seed/tonkotsu-88/400/300",
+      "imageHint": "tonkotsu ramen"
+    },
+    {
+      "id": "spicy-miso-ramen",
+      "description": "Rich miso broth with spicy pork",
+      "imageUrl": "https://picsum.photos/seed/miso-ramen-99/400/300",
+      "imageHint": "miso ramen"
+    },
+    {
+      "id": "shrimp-tempura",
+      "description": "Crispy battered jumbo shrimp",
+      "imageUrl": "https://picsum.photos/seed/shrimp-tempura-11/400/300",
+      "imageHint": "shrimp tempura"
+    },
+    {
+      "id": "vegetable-tempura",
+      "description": "Crispy seasonal vegetable tempura",
+      "imageUrl": "https://picsum.photos/seed/veg-tempura-22/400/300",
+      "imageHint": "vegetable tempura"
+    },
+    {
+      "id": "gyoza",
+      "description": "Pan-seared pork dumplings",
+      "imageUrl": "https://picsum.photos/seed/gyoza-33/400/300",
+      "imageHint": "gyoza"
+    },
+    {
+      "id": "edamame",
+      "description": "Steamed soybeans with sea salt",
+      "imageUrl": "https://picsum.photos/seed/edamame-44/400/300",
+      "imageHint": "edamame"
+    },
+    {
+      "id": "matcha-tiramisu",
+      "description": "Green tea flavored tiramisu",
+      "imageUrl": "https://picsum.photos/seed/matcha-cake-55/400/300",
+      "imageHint": "matcha cake"
+    },
+    {
+      "id": "hot-sake",
+      "description": "Premium warm Japanese rice wine",
+      "imageUrl": "https://picsum.photos/seed/sake-66/400/300",
+      "imageHint": "sake"
+    }
+  ]
+}
